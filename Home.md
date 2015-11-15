@@ -1,3 +1,11 @@
+## Installing Mongodb
+
+Pitta requires mongodb in order to run.
+* windows: [downloads](https://www.mongodb.org/downloads#production) 
+* ubuntu: follow this [guide](https://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/)
+
+then just start the server and you should be fine
+
 ## Running pitta on server as a self-contained jar:
 * build it first
  * `bower install`
